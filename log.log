@@ -2817,3 +2817,8 @@
 [2026-11-30 06:51:26] ⚠️ Błąd pobierania listy https://forum.kiepscy.org.pl/viewforum.php?f=8: HTTPSConnectionPool(host='forum.kiepscy.org.pl', port=443): Max retries exceeded with url: /viewforum.php?f=8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='forum.kiepscy.org.pl', port=443) at 0x7146b55fcee0>, 'Connection to forum.kiepscy.org.pl timed out. (connect timeout=40)'))
 [2026-11-30 06:51:26] 😴 Brak jakiejkolwiek aktywności w tematach z wczorajszego i dzisiejszego dnia. Koniec.
 [2026-11-30 06:51:26] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-11-30 06:55:36] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-11-29 do 2026-11-30
+[2026-11-30 06:55:37] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-11-30 06:56:17] ⚠️ Błąd pobierania listy https://forum.kiepscy.org.pl/viewforum.php?f=8: HTTPSConnectionPool(host='forum.kiepscy.org.pl', port=443): Max retries exceeded with url: /viewforum.php?f=8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='forum.kiepscy.org.pl', port=443) at 0x7999747fcee0>, 'Connection to forum.kiepscy.org.pl timed out. (connect timeout=40)'))
+[2026-11-30 06:56:17] 😴 Brak jakiejkolwiek aktywności w tematach z wczorajszego i dzisiejszego dnia. Koniec.
+[2026-11-30 06:56:17] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
