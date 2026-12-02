@@ -5541,3 +5541,18 @@
 [2026-12-02 22:46:00] ℹ️ Post użytkownika tataraktohely w temacie '004 Rekord Guinnessa' z dnia 2026-12-02 nie zawiera poprawnej oceny na końcu.
 [2026-12-02 22:46:00] ⚠️ Odrzucono ocenę: tataraktohely ocenił '004 Rekord Guinnessa', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-02 22:46:00] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-02 22:50:45] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-01 do 2026-12-02
+[2026-12-02 22:50:45] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-02 22:50:48] 🎯 Znaleziono 2 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-02 22:51:09] ℹ️ Post użytkownika kafel w temacie '004 Rekord Guinnessa' z dnia 2026-12-02 nie zawiera poprawnej oceny na końcu.
+[2026-12-02 22:51:09] ℹ️ Post użytkownika tataraktohely w temacie '004 Rekord Guinnessa' z dnia 2026-12-02 nie zawiera poprawnej oceny na końcu.
+[2026-12-02 22:51:09] ℹ️ Post użytkownika kafel w temacie '004 Rekord Guinnessa' z dnia 2026-12-02 nie zawiera poprawnej oceny na końcu.
+[2026-12-02 22:51:09] ℹ️ Post użytkownika tataraktohely w temacie '004 Rekord Guinnessa' z dnia 2026-12-02 nie zawiera poprawnej oceny na końcu.
+[2026-12-02 22:51:09] ✨ Akceptacja oceny: tataraktohely ocenił '005 Kiepski film' na 9/10
+[2026-12-02 22:51:09] ⚠️ Odrzucono ocenę: tataraktohely ocenił '004 Rekord Guinnessa', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-02 22:51:09] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-02 22:51:11] 🎯 PODGLĄD DANYCH dla '005 Kiepski film':
+[2026-12-02 22:51:11]    • Przed: Liczba ocen=87, Średnia=8.51, Suma=740.37
+[2026-12-02 22:51:11]    • Po:    Liczba ocen=88, Średnia=8,52, Suma=749.37
+[2026-12-02 22:51:12] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-02 22:51:24] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
