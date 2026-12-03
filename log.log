@@ -4762,3 +4762,8 @@
 [2026-12-03 06:35:57] ℹ️ Post użytkownika tataraktohely w temacie '004 Rekord Guinnessa' z dnia 2026-12-02 nie zawiera poprawnej oceny na końcu.
 [2026-12-03 06:35:57] ⚠️ Odrzucono ocenę: tataraktohely ocenił '005 Kiepski film', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-03 06:35:57] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-03 06:40:48] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-02 do 2026-12-03
+[2026-12-03 06:40:48] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-03 06:41:28] ⚠️ Błąd pobierania listy https://forum.kiepscy.org.pl/viewforum.php?f=8: HTTPSConnectionPool(host='forum.kiepscy.org.pl', port=443): Max retries exceeded with url: /viewforum.php?f=8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='forum.kiepscy.org.pl', port=443) at 0x73b43fffcf10>, 'Connection to forum.kiepscy.org.pl timed out. (connect timeout=40)'))
+[2026-12-03 06:41:28] 😴 Brak jakiejkolwiek aktywności w tematach z wczorajszego i dzisiejszego dnia. Koniec.
+[2026-12-03 06:41:28] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
