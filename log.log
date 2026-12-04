@@ -5308,3 +5308,13 @@
 [2026-12-04 21:15:44] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
 [2026-12-04 21:15:46] 😴 Brak jakiejkolwiek aktywności w tematach z wczorajszego i dzisiejszego dnia. Koniec.
 [2026-12-04 21:15:46] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-04 21:20:43] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-03 do 2026-12-04
+[2026-12-04 21:20:43] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-04 21:20:46] 🎯 Znaleziono 1 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-04 21:20:52] ✨ Akceptacja oceny: tataraktohely ocenił '007 Kiepski czarnowidz' na 8/10
+[2026-12-04 21:20:52] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-04 21:20:55] 🎯 PODGLĄD DANYCH dla '007 Kiepski czarnowidz':
+[2026-12-04 21:20:55]    • Przed: Liczba ocen=72, Średnia=8.87, Suma=638.64
+[2026-12-04 21:20:55]    • Po:    Liczba ocen=73, Średnia=8,86, Suma=646.64
+[2026-12-04 21:20:55] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-04 21:21:08] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
