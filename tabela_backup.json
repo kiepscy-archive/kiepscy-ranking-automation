@@ -500,12 +500,6 @@
     [
         "<center><span style=\"color: #ff0000\"><strong>82</strong><center></center></span></center>",
         "<center>8,87</center>",
-        "<a href=\"http://kiepscy.org.pl/007-kiepski-czarnowidz/\"><center>007 Kiepski czarnowidz<center></a>",
-        "<center>72</center>"
-    ],
-    [
-        "<center><span style=\"color: #ff0000\"><strong>82</strong><center></center></span></center>",
-        "<center>8,87</center>",
         "<a href=\"http://kiepscy.org.pl/010-kiepscy-mordercy/\"><center>010 Kiepscy mordercy<center></a>",
         "<center>71</center>"
     ],
@@ -516,7 +510,13 @@
         "<center>38</center>"
     ],
     [
-        "<center><span style=\"color: #ff0000\"><strong>86</strong><center></center></span></center>",
+        "<center><span style=\"color: #ff0000\"><strong>85</strong><center></center></span></center>",
+        "<center>8,86</center>",
+        "<a href=\"http://kiepscy.org.pl/007-kiepski-czarnowidz/\"><center>007 Kiepski czarnowidz<center></a>",
+        "<center>73</center>"
+    ],
+    [
+        "<center><span style=\"color: #ff0000\"><strong>85</strong><center></center></span></center>",
         "<center>8,86</center>",
         "<a href=\"http://kiepscy.org.pl/271-flaszka-niedopitka/\"><center>271 Flaszka niedopitka<center></a>",
         "<center>56</center>"

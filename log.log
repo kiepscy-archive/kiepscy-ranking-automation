@@ -5150,3 +5150,14 @@
 [2026-12-05 22:15:48] 🎯 Znaleziono 1 temat(y) z nową aktywnością. Pobieranie postów...
 [2026-12-05 22:15:55] ⚠️ Odrzucono ocenę: tataraktohely ocenił '007 Kiepski czarnowidz', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-05 22:15:55] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-05 22:20:42] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-04 do 2026-12-05
+[2026-12-05 22:20:43] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-05 22:20:46] 🎯 Znaleziono 2 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-05 22:20:57] ✨ Akceptacja oceny: tataraktohely ocenił '008 Kiepskie żarty' na 7/10
+[2026-12-05 22:20:57] ⚠️ Odrzucono ocenę: tataraktohely ocenił '007 Kiepski czarnowidz', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-05 22:20:58] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-05 22:21:00] 🎯 PODGLĄD DANYCH dla '008 Kiepskie żarty':
+[2026-12-05 22:21:00]    • Przed: Liczba ocen=69, Średnia=8.5, Suma=586.50
+[2026-12-05 22:21:00]    • Po:    Liczba ocen=70, Średnia=8,48, Suma=593.50
+[2026-12-05 22:21:00] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-05 22:21:15] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
