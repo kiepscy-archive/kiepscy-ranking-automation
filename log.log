@@ -3440,3 +3440,10 @@
 [2026-12-06 11:51:07]    • Po:    Liczba ocen=18, Średnia=2,28, Suma=41.06
 [2026-12-06 11:51:07] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-06 11:51:20] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-06 11:55:40] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-05 do 2026-12-06
+[2026-12-06 11:55:40] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-06 11:55:46] 🎯 Znaleziono 3 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-06 11:56:11] ⚠️ Odrzucono ocenę: tataraktohely ocenił '008 Kiepskie żarty', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-06 11:56:11] ⚠️ Odrzucono ocenę: Dziad ocenił '157 Lucyferdek', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-06 11:56:11] ⚠️ Odrzucono ocenę: Dziad ocenił '568 Strzygbusters', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-06 11:56:11] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
