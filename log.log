@@ -4306,3 +4306,17 @@
 [2026-12-06 22:03:24] ⚠️ Odrzucono ocenę: Patt ocenił '517 Mikołaj Kopernik', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-06 22:03:24] ⚠️ Odrzucono ocenę: Dziad ocenił '568 Strzygbusters', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-06 22:03:24] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-06 22:05:39] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-05 do 2026-12-06
+[2026-12-06 22:05:39] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-06 22:06:25] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-06 22:08:24] ⚠️ Odrzucono ocenę: tataraktohely ocenił '008 Kiepskie żarty', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-06 22:08:24] ⚠️ Odrzucono ocenę: Dziad ocenił '157 Lucyferdek', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-06 22:08:24] ✨ Akceptacja oceny: Patt ocenił '518 Trzy siostry' na 8/10
+[2026-12-06 22:08:24] ⚠️ Odrzucono ocenę: Patt ocenił '517 Mikołaj Kopernik', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-06 22:08:24] ⚠️ Odrzucono ocenę: Dziad ocenił '568 Strzygbusters', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-06 22:08:24] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-06 22:08:49] 🎯 PODGLĄD DANYCH dla '518 Trzy siostry':
+[2026-12-06 22:08:49]    • Przed: Liczba ocen=21, Średnia=6.05, Suma=127.05
+[2026-12-06 22:08:49]    • Po:    Liczba ocen=22, Średnia=6,14, Suma=135.05
+[2026-12-06 22:08:49] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-06 22:09:34] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
