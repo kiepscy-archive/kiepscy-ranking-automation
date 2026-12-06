@@ -4098,3 +4098,10 @@
 [2026-12-06 19:41:47] ⚠️ Odrzucono ocenę: Dziad ocenił '157 Lucyferdek', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-06 19:41:47] ⚠️ Odrzucono ocenę: Dziad ocenił '568 Strzygbusters', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-06 19:41:47] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-06 19:45:46] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-05 do 2026-12-06
+[2026-12-06 19:45:46] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-06 19:46:55] ⚠️ Błąd pobierania listy https://forum.kiepscy.org.pl/viewforum.php?f=40: HTTPSConnectionPool(host='forum.kiepscy.org.pl', port=443): Max retries exceeded with url: /viewforum.php?f=40 (Caused by ConnectTimeoutError(<HTTPSConnection(host='forum.kiepscy.org.pl', port=443) at 0x71a259f87be0>, 'Connection to forum.kiepscy.org.pl timed out. (connect timeout=40)'))
+[2026-12-06 19:47:40] ⚠️ Błąd pobierania listy https://forum.kiepscy.org.pl/viewforum.php?f=145: HTTPSConnectionPool(host='forum.kiepscy.org.pl', port=443): Max retries exceeded with url: /viewforum.php?f=145 (Caused by ConnectTimeoutError(<HTTPSConnection(host='forum.kiepscy.org.pl', port=443) at 0x71a259fd44f0>, 'Connection to forum.kiepscy.org.pl timed out. (connect timeout=40)'))
+[2026-12-06 19:47:40] 🎯 Znaleziono 1 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-06 19:48:25] ⚠️ Błąd podczas skanowania https://forum.kiepscy.org.pl/viewtopic.php?t=853: HTTPSConnectionPool(host='forum.kiepscy.org.pl', port=443): Max retries exceeded with url: /viewtopic.php?t=853 (Caused by ConnectTimeoutError(<HTTPSConnection(host='forum.kiepscy.org.pl', port=443) at 0x71a259fd4dc0>, 'Connection to forum.kiepscy.org.pl timed out. (connect timeout=40)'))
+[2026-12-06 19:48:25] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
