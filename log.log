@@ -4953,3 +4953,17 @@
 [2026-12-07 16:51:28] ⚠️ Odrzucono ocenę: Patt ocenił '517 Mikołaj Kopernik', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-07 16:51:28] ⚠️ Odrzucono ocenę: Dziad ocenił '568 Strzygbusters', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-07 16:51:28] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-07 16:55:39] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-06 do 2026-12-07
+[2026-12-07 16:55:39] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-07 16:55:48] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-07 16:56:09] ✨ Akceptacja oceny: tataraktohely ocenił '010 Kiepscy mordercy' na 3/10
+[2026-12-07 16:56:09] ⚠️ Odrzucono ocenę: Dziad ocenił '157 Lucyferdek', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-07 16:56:09] ⚠️ Odrzucono ocenę: Patt ocenił '518 Trzy siostry', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-07 16:56:09] ⚠️ Odrzucono ocenę: Patt ocenił '517 Mikołaj Kopernik', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-07 16:56:09] ⚠️ Odrzucono ocenę: Dziad ocenił '568 Strzygbusters', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-07 16:56:09] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-07 16:56:13] 🎯 PODGLĄD DANYCH dla '010 Kiepscy mordercy':
+[2026-12-07 16:56:13]    • Przed: Liczba ocen=71, Średnia=8.87, Suma=629.77
+[2026-12-07 16:56:13]    • Po:    Liczba ocen=72, Średnia=8,79, Suma=632.77
+[2026-12-07 16:56:13] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-07 16:56:32] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
