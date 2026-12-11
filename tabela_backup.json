@@ -434,12 +434,6 @@
     [
         "<center><span style=\"color: #ff0000\"><strong>72</strong><center></center></span></center>",
         "<center>8,91</center>",
-        "<a href=\"http://kiepscy.org.pl/011-gumowy-interes/\"><center>011 Gumowy interes<center></a>",
-        "<center>81</center>"
-    ],
-    [
-        "<center><span style=\"color: #ff0000\"><strong>72</strong><center></center></span></center>",
-        "<center>8,91</center>",
         "<a href=\"http://kiepscy.org.pl/044-kiepski-prezydent/\"><center>044 Kiepski prezydent<center></a>",
         "<center>46</center>"
     ],
@@ -456,25 +450,31 @@
         "<center>33</center>"
     ],
     [
-        "<center><span style=\"color: #ff0000\"><strong>76</strong><center></center></span></center>",
+        "<center><span style=\"color: #ff0000\"><strong>75</strong><center></center></span></center>",
         "<center>8,9</center>",
         "<a href=\"http://kiepscy.org.pl/052-lato-w-miescie/\"><center>052 Lato w mieście<center></a>",
         "<center>49</center>"
     ],
     [
-        "<center><span style=\"color: #ff0000\"><strong>76</strong><center></center></span></center>",
+        "<center><span style=\"color: #ff0000\"><strong>75</strong><center></center></span></center>",
         "<center>8,9</center>",
         "<a href=\"http://kiepscy.org.pl/126-pic-na-wode/\"><center>126 Pic na wodę <center></a>",
         "<center>41</center>"
     ],
     [
-        "<center><span style=\"color: #ff0000\"><strong>76</strong><center></center></span></center>",
+        "<center><span style=\"color: #ff0000\"><strong>75</strong><center></center></span></center>",
         "<center>8,9</center>",
         "<a href=\"http://kiepscy.org.pl/214-ekolodzy/\"><center>214 Ekolodzy<center></a>",
         "<center>40</center>"
     ],
     [
-        "<center><span style=\"color: #ff0000\"><strong>79</strong><center></center></span></center>",
+        "<center><span style=\"color: #ff0000\"><strong>78</strong><center></center></span></center>",
+        "<center>8,89</center>",
+        "<a href=\"http://kiepscy.org.pl/011-gumowy-interes/\"><center>011 Gumowy interes<center></a>",
+        "<center>82</center>"
+    ],
+    [
+        "<center><span style=\"color: #ff0000\"><strong>78</strong><center></center></span></center>",
         "<center>8,89</center>",
         "<a href=\"http://kiepscy.org.pl/159-andropauza/\"><center>159 Andropauza<center></a>",
         "<center>45</center>"
