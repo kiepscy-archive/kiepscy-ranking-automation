@@ -3974,3 +3974,9 @@
 [2026-12-11 21:11:07]    • Po:    Liczba ocen=66, Średnia=8,59, Suma=566.90
 [2026-12-11 21:11:07] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-11 21:11:20] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-11 21:15:46] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-10 do 2026-12-11
+[2026-12-11 21:15:46] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-11 21:15:51] 🎯 Znaleziono 2 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-11 21:16:08] ⚠️ Odrzucono ocenę: tataraktohely ocenił '012 Rolki, czyli total gigant', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-11 21:16:08] ⚠️ Odrzucono ocenę: tataraktohely ocenił '011 Gumowy interes', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-11 21:16:08] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
