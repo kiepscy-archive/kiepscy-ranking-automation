@@ -4650,3 +4650,16 @@
 [2026-12-12 22:41:00] ⚠️ Odrzucono ocenę: tataraktohely ocenił '012 Rolki, czyli total gigant', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-12 22:41:00] ⚠️ Odrzucono ocenę: Patt ocenił '520 Zmiana czasu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-12 22:41:00] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-12 22:45:41] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-11 do 2026-12-12
+[2026-12-12 22:45:41] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-12 22:45:49] 🎯 Znaleziono 4 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-12 22:45:59] ℹ️ Post użytkownika Pabfer w temacie '467 Powrót Kopcińskiego' z dnia 2026-12-12 nie zawiera poprawnej oceny na końcu.
+[2026-12-12 22:46:02] ⚠️ Odrzucono ocenę: tataraktohely ocenił '012 Rolki, czyli total gigant', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-12 22:46:02] ✨ Akceptacja oceny: Patt ocenił '521 Düsseldorf' na 7/10
+[2026-12-12 22:46:02] ⚠️ Odrzucono ocenę: Patt ocenił '520 Zmiana czasu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-12 22:46:02] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-12 22:46:04] 🎯 PODGLĄD DANYCH dla '521 Düsseldorf':
+[2026-12-12 22:46:04]    • Przed: Liczba ocen=19, Średnia=5.63, Suma=106.97
+[2026-12-12 22:46:04]    • Po:    Liczba ocen=20, Średnia=5,7, Suma=113.97
+[2026-12-12 22:46:05] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-12 22:46:18] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
