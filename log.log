@@ -5499,3 +5499,17 @@
 [2026-12-13 22:41:04] ⚠️ Odrzucono ocenę: Patt ocenił '521 Düsseldorf', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-13 22:41:04] ⚠️ Odrzucono ocenę: Patt ocenił '520 Zmiana czasu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-13 22:41:04] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-13 22:45:40] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-12 do 2026-12-13
+[2026-12-13 22:45:40] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-13 22:45:46] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-13 22:45:59] ℹ️ Post użytkownika Pabfer w temacie '467 Powrót Kopcińskiego' z dnia 2026-12-12 nie zawiera poprawnej oceny na końcu.
+[2026-12-13 22:46:03] ⚠️ Odrzucono ocenę: tataraktohely ocenił '013 Kiepscy dają czadu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-13 22:46:03] ✨ Akceptacja oceny: Patt ocenił '522 Wiele hałasu o nic' na 2/10
+[2026-12-13 22:46:03] ⚠️ Odrzucono ocenę: Patt ocenił '521 Düsseldorf', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-13 22:46:03] ⚠️ Odrzucono ocenę: Patt ocenił '520 Zmiana czasu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-13 22:46:03] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-13 22:46:06] 🎯 PODGLĄD DANYCH dla '522 Wiele hałasu o nic':
+[2026-12-13 22:46:06]    • Przed: Liczba ocen=17, Średnia=3.59, Suma=61.03
+[2026-12-13 22:46:06]    • Po:    Liczba ocen=18, Średnia=3,5, Suma=63.03
+[2026-12-13 22:46:06] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-13 22:46:20] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
