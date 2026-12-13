@@ -5411,3 +5411,11 @@
 [2026-12-13 21:46:11]    • Po:    Liczba ocen=83, Średnia=9,04, Suma=750.10
 [2026-12-13 21:46:12] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-13 21:46:28] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-13 21:50:42] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-12 do 2026-12-13
+[2026-12-13 21:50:42] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-13 21:50:47] 🎯 Znaleziono 4 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-13 21:50:55] ℹ️ Post użytkownika Pabfer w temacie '467 Powrót Kopcińskiego' z dnia 2026-12-12 nie zawiera poprawnej oceny na końcu.
+[2026-12-13 21:50:57] ⚠️ Odrzucono ocenę: tataraktohely ocenił '013 Kiepscy dają czadu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-13 21:50:57] ⚠️ Odrzucono ocenę: Patt ocenił '521 Düsseldorf', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-13 21:50:57] ⚠️ Odrzucono ocenę: Patt ocenił '520 Zmiana czasu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-13 21:50:57] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
