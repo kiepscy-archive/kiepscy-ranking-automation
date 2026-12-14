@@ -6135,3 +6135,15 @@
 [2026-12-14 16:06:01]    • Po:    Liczba ocen=31, Średnia=6,45, Suma=200.10
 [2026-12-14 16:06:01] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-14 16:06:17] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-14 16:10:43] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-13 do 2026-12-14
+[2026-12-14 16:10:43] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-14 16:10:51] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-14 16:11:01] ℹ️ Post użytkownika MayraLoantee w temacie '460 Magiel' z dnia 2026-12-14 nie zawiera poprawnej oceny na końcu.
+[2026-12-14 16:11:05] ℹ️ Post użytkownika Pabfer w temacie '522 Wiele hałasu o nic' z dnia 2026-12-13 nie zawiera poprawnej oceny na końcu.
+[2026-12-14 16:11:05] ℹ️ Post użytkownika Patt w temacie '522 Wiele hałasu o nic' z dnia 2026-12-14 nie zawiera poprawnej oceny na końcu.
+[2026-12-14 16:11:05] ℹ️ Post użytkownika Pabfer w temacie '522 Wiele hałasu o nic' z dnia 2026-12-14 nie zawiera poprawnej oceny na końcu.
+[2026-12-14 16:11:07] ⚠️ Odrzucono ocenę: tataraktohely ocenił '013 Kiepscy dają czadu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-14 16:11:07] ⚠️ Odrzucono ocenę: kafel ocenił '493 Zbigniew Wodecki', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-14 16:11:07] ⚠️ Odrzucono ocenę: Patt ocenił '522 Wiele hałasu o nic', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-14 16:11:07] ⚠️ Odrzucono ocenę: Patt ocenił '523 Non profit', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-14 16:11:07] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
