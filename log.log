@@ -6118,3 +6118,20 @@
 [2026-12-14 16:01:32] ⚠️ Odrzucono ocenę: Patt ocenił '522 Wiele hałasu o nic', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-14 16:01:32] ⚠️ Odrzucono ocenę: Patt ocenił '523 Non profit', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-14 16:01:32] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-14 16:05:35] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-13 do 2026-12-14
+[2026-12-14 16:05:35] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-14 16:05:43] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-14 16:05:53] ℹ️ Post użytkownika MayraLoantee w temacie '460 Magiel' z dnia 2026-12-14 nie zawiera poprawnej oceny na końcu.
+[2026-12-14 16:05:58] ℹ️ Post użytkownika Pabfer w temacie '522 Wiele hałasu o nic' z dnia 2026-12-13 nie zawiera poprawnej oceny na końcu.
+[2026-12-14 16:05:58] ℹ️ Post użytkownika Patt w temacie '522 Wiele hałasu o nic' z dnia 2026-12-14 nie zawiera poprawnej oceny na końcu.
+[2026-12-14 16:05:58] ℹ️ Post użytkownika Pabfer w temacie '522 Wiele hałasu o nic' z dnia 2026-12-14 nie zawiera poprawnej oceny na końcu.
+[2026-12-14 16:05:59] ⚠️ Odrzucono ocenę: tataraktohely ocenił '013 Kiepscy dają czadu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-14 16:05:59] ✨ Akceptacja oceny: kafel ocenił '493 Zbigniew Wodecki' na 6/10
+[2026-12-14 16:05:59] ⚠️ Odrzucono ocenę: Patt ocenił '522 Wiele hałasu o nic', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-14 16:05:59] ⚠️ Odrzucono ocenę: Patt ocenił '523 Non profit', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-14 16:05:59] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-14 16:06:01] 🎯 PODGLĄD DANYCH dla '493 Zbigniew Wodecki':
+[2026-12-14 16:06:01]    • Przed: Liczba ocen=30, Średnia=6.47, Suma=194.10
+[2026-12-14 16:06:01]    • Po:    Liczba ocen=31, Średnia=6,45, Suma=200.10
+[2026-12-14 16:06:01] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-14 16:06:17] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
