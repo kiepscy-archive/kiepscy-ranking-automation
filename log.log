@@ -3262,3 +3262,13 @@
 [2026-12-19 18:30:59] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
 [2026-12-19 18:31:00] 😴 Brak jakiejkolwiek aktywności w tematach z wczorajszego i dzisiejszego dnia. Koniec.
 [2026-12-19 18:31:00] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-19 18:35:51] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-18 do 2026-12-19
+[2026-12-19 18:35:51] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-19 18:35:55] 🎯 Znaleziono 1 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-19 18:35:59] ✨ Akceptacja oceny: kacrudy ocenił '039 Żłopuś' na 3/10
+[2026-12-19 18:36:00] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-19 18:36:03] 🎯 PODGLĄD DANYCH dla '039 Żłopuś':
+[2026-12-19 18:36:03]    • Przed: Liczba ocen=47, Średnia=7.79, Suma=366.13
+[2026-12-19 18:36:03]    • Po:    Liczba ocen=48, Średnia=7,69, Suma=369.13
+[2026-12-19 18:36:03] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-19 18:36:17] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
