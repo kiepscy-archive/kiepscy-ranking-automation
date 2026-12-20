@@ -3735,3 +3735,11 @@
 [2026-12-20 15:11:06]    • Po:    Liczba ocen=58, Średnia=7,64, Suma=443.04
 [2026-12-20 15:11:06] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-20 15:11:25] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-20 15:15:47] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-19 do 2026-12-20
+[2026-12-20 15:15:48] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-20 15:15:52] 🎯 Znaleziono 4 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-20 15:16:05] ⚠️ Odrzucono ocenę: tataraktohely ocenił '029 Złote kierpce', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-20 15:16:05] ⚠️ Odrzucono ocenę: kacrudy ocenił '039 Żłopuś', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-20 15:16:05] ⚠️ Odrzucono ocenę: Patt ocenił '525 Fachowiec', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-20 15:16:05] ⚠️ Odrzucono ocenę: Patt ocenił '524 Arcyfakt', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-20 15:16:05] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
