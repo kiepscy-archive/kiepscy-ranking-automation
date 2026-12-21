@@ -5945,3 +5945,20 @@
 [2026-12-21 18:26:08] ⚠️ Odrzucono ocenę: Patt ocenił '525 Fachowiec', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-21 18:26:08] ⚠️ Odrzucono ocenę: Patt ocenił '524 Arcyfakt', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-21 18:26:08] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-21 18:31:06] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-20 do 2026-12-21
+[2026-12-21 18:31:07] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-21 18:31:11] 🎯 Znaleziono 8 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-21 18:31:20] ℹ️ Post użytkownika tataraktohely w temacie '030 Kiepska bajka o złotym jajku' z dnia 2026-12-21 nie zawiera poprawnej oceny na końcu.
+[2026-12-21 18:31:33] ✨ Akceptacja oceny: kacrudy ocenił '121 Towariszcz komandir' na 4/10
+[2026-12-21 18:31:33] ⚠️ Odrzucono ocenę: tataraktohely ocenił '029 Złote kierpce', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-21 18:31:33] ⚠️ Odrzucono ocenę: Patt ocenił '528 Mężczyzna w kapeluszu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-21 18:31:33] ⚠️ Odrzucono ocenę: Patt ocenił '527 Kalafior', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-21 18:31:33] ⚠️ Odrzucono ocenę: Patt ocenił '526 Orinoko', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-21 18:31:33] ⚠️ Odrzucono ocenę: Patt ocenił '525 Fachowiec', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-21 18:31:33] ⚠️ Odrzucono ocenę: Patt ocenił '524 Arcyfakt', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-21 18:31:33] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-21 18:31:36] 🎯 PODGLĄD DANYCH dla '121 Towariszcz komandir':
+[2026-12-21 18:31:36]    • Przed: Liczba ocen=41, Średnia=7.39, Suma=302.99
+[2026-12-21 18:31:36]    • Po:    Liczba ocen=42, Średnia=7,31, Suma=306.99
+[2026-12-21 18:31:36] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-21 18:31:52] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
