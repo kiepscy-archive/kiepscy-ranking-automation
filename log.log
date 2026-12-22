@@ -7377,3 +7377,19 @@
 [2026-12-22 18:31:38] ⚠️ Odrzucono ocenę: Patt ocenił '528 Mężczyzna w kapeluszu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-22 18:31:38] ⚠️ Odrzucono ocenę: Patt ocenił '527 Kalafior', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-22 18:31:38] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-22 18:35:43] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-21 do 2026-12-22
+[2026-12-22 18:35:43] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-22 18:35:50] 🎯 Znaleziono 7 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-22 18:36:10] ℹ️ Post użytkownika tataraktohely w temacie '030 Kiepska bajka o złotym jajku' z dnia 2026-12-21 nie zawiera poprawnej oceny na końcu.
+[2026-12-22 18:36:17] ✨ Akceptacja oceny: kacrudy ocenił '094 Polak potrafi' na 4/10
+[2026-12-22 18:36:17] ⚠️ Odrzucono ocenę: tataraktohely ocenił '032 Okrutna pizza', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-22 18:36:17] ⚠️ Odrzucono ocenę: kacrudy ocenił '121 Towariszcz komandir', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-22 18:36:17] ⚠️ Odrzucono ocenę: kafel ocenił '494 Ukulele', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-22 18:36:17] ⚠️ Odrzucono ocenę: Patt ocenił '528 Mężczyzna w kapeluszu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-22 18:36:17] ⚠️ Odrzucono ocenę: Patt ocenił '527 Kalafior', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-22 18:36:17] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-22 18:36:20] 🎯 PODGLĄD DANYCH dla '094 Polak potrafi':
+[2026-12-22 18:36:20]    • Przed: Liczba ocen=40, Średnia=8.85, Suma=354.00
+[2026-12-22 18:36:20]    • Po:    Liczba ocen=41, Średnia=8,73, Suma=358.00
+[2026-12-22 18:36:20] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-22 18:36:38] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
