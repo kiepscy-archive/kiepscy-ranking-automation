@@ -7122,3 +7122,18 @@
 [2026-12-22 16:26:05] ⚠️ Odrzucono ocenę: Patt ocenił '528 Mężczyzna w kapeluszu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-22 16:26:05] ⚠️ Odrzucono ocenę: Patt ocenił '527 Kalafior', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-22 16:26:05] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-22 16:31:08] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-21 do 2026-12-22
+[2026-12-22 16:31:08] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-22 16:31:14] 🎯 Znaleziono 6 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-22 16:31:27] ℹ️ Post użytkownika tataraktohely w temacie '030 Kiepska bajka o złotym jajku' z dnia 2026-12-21 nie zawiera poprawnej oceny na końcu.
+[2026-12-22 16:31:32] ⚠️ Odrzucono ocenę: tataraktohely ocenił '032 Okrutna pizza', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-22 16:31:32] ⚠️ Odrzucono ocenę: kacrudy ocenił '121 Towariszcz komandir', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-22 16:31:32] ✨ Akceptacja oceny: kafel ocenił '494 Ukulele' na 9/10
+[2026-12-22 16:31:32] ⚠️ Odrzucono ocenę: Patt ocenił '528 Mężczyzna w kapeluszu', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-22 16:31:32] ⚠️ Odrzucono ocenę: Patt ocenił '527 Kalafior', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-22 16:31:32] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-22 16:31:34] 🎯 PODGLĄD DANYCH dla '494 Ukulele':
+[2026-12-22 16:31:34]    • Przed: Liczba ocen=27, Średnia=5.48, Suma=147.96
+[2026-12-22 16:31:34]    • Po:    Liczba ocen=28, Średnia=5,61, Suma=156.96
+[2026-12-22 16:31:34] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-22 16:31:50] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
