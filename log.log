@@ -8461,3 +8461,19 @@
 [2026-12-23 21:51:13] ⚠️ Odrzucono ocenę: kafel ocenił '495 Upiór', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-23 21:51:13] ⚠️ Odrzucono ocenę: kafel ocenił '494 Ukulele', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-23 21:51:13] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-23 21:55:39] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-22 do 2026-12-23
+[2026-12-23 21:55:39] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-23 21:55:44] 🎯 Znaleziono 6 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-23 21:56:13] ℹ️ Post użytkownika Pabfer w temacie '494 Ukulele' z dnia 2026-12-22 nie zawiera poprawnej oceny na końcu.
+[2026-12-23 21:56:13] ✨ Akceptacja oceny: tataraktohely ocenił '036 Doktor Śledzik i mister Zgredzik' na 7/10
+[2026-12-23 21:56:13] ⚠️ Odrzucono ocenę: kacrudy ocenił '027 Kreatura mody', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 21:56:13] ⚠️ Odrzucono ocenę: kacrudy ocenił '094 Polak potrafi', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 21:56:13] ⚠️ Odrzucono ocenę: tataraktohely ocenił '032 Okrutna pizza', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 21:56:13] ⚠️ Odrzucono ocenę: kafel ocenił '495 Upiór', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 21:56:13] ⚠️ Odrzucono ocenę: kafel ocenił '494 Ukulele', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 21:56:13] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-23 21:56:15] 🎯 PODGLĄD DANYCH dla '036 Doktor Śledzik i mister Zgredzik':
+[2026-12-23 21:56:15]    • Przed: Liczba ocen=57, Średnia=8.46, Suma=482.22
+[2026-12-23 21:56:15]    • Po:    Liczba ocen=58, Średnia=8,43, Suma=489.22
+[2026-12-23 21:56:15] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-23 21:56:32] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
