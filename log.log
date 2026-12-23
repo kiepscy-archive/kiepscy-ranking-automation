@@ -8036,3 +8036,18 @@
 [2026-12-23 18:21:24] ⚠️ Odrzucono ocenę: tataraktohely ocenił '032 Okrutna pizza', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-23 18:21:24] ⚠️ Odrzucono ocenę: kafel ocenił '494 Ukulele', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-23 18:21:24] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-23 18:25:44] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-22 do 2026-12-23
+[2026-12-23 18:25:44] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-23 18:25:48] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-23 18:26:11] ℹ️ Post użytkownika Pabfer w temacie '494 Ukulele' z dnia 2026-12-22 nie zawiera poprawnej oceny na końcu.
+[2026-12-23 18:26:11] ⚠️ Odrzucono ocenę: kacrudy ocenił '027 Kreatura mody', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 18:26:11] ⚠️ Odrzucono ocenę: kacrudy ocenił '094 Polak potrafi', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 18:26:11] ⚠️ Odrzucono ocenę: tataraktohely ocenił '032 Okrutna pizza', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 18:26:11] ✨ Akceptacja oceny: kafel ocenił '495 Upiór' na 3/10
+[2026-12-23 18:26:11] ⚠️ Odrzucono ocenę: kafel ocenił '494 Ukulele', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 18:26:12] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-23 18:26:15] 🎯 PODGLĄD DANYCH dla '495 Upiór':
+[2026-12-23 18:26:15]    • Przed: Liczba ocen=24, Średnia=4.79, Suma=114.96
+[2026-12-23 18:26:15]    • Po:    Liczba ocen=25, Średnia=4,72, Suma=117.96
+[2026-12-23 18:26:15] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-23 18:26:31] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
