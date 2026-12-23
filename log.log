@@ -8051,3 +8051,13 @@
 [2026-12-23 18:26:15]    • Po:    Liczba ocen=25, Średnia=4,72, Suma=117.96
 [2026-12-23 18:26:15] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-23 18:26:31] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-23 18:31:06] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-22 do 2026-12-23
+[2026-12-23 18:31:06] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-23 18:31:11] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-23 18:31:31] ℹ️ Post użytkownika Pabfer w temacie '494 Ukulele' z dnia 2026-12-22 nie zawiera poprawnej oceny na końcu.
+[2026-12-23 18:31:31] ⚠️ Odrzucono ocenę: kacrudy ocenił '027 Kreatura mody', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 18:31:31] ⚠️ Odrzucono ocenę: kacrudy ocenił '094 Polak potrafi', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 18:31:31] ⚠️ Odrzucono ocenę: tataraktohely ocenił '032 Okrutna pizza', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 18:31:31] ⚠️ Odrzucono ocenę: kafel ocenił '495 Upiór', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 18:31:31] ⚠️ Odrzucono ocenę: kafel ocenił '494 Ukulele', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-23 18:31:31] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
