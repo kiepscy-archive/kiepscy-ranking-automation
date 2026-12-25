@@ -5001,3 +5001,8 @@
 [2026-12-25 10:45:58]    • Po:    Liczba ocen=39, Średnia=8,23, Suma=320.98
 [2026-12-25 10:45:58] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-25 10:46:15] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-25 10:50:44] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-24 do 2026-12-25
+[2026-12-25 10:50:44] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-25 10:50:47] 🎯 Znaleziono 1 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-25 10:50:51] ⚠️ Odrzucono ocenę: JanMariaRumba ocenił '133 Lolek', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-25 10:50:51] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
