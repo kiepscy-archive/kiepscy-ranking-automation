@@ -4991,3 +4991,13 @@
 [2026-12-25 10:40:45] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
 [2026-12-25 10:40:47] 😴 Brak jakiejkolwiek aktywności w tematach z wczorajszego i dzisiejszego dnia. Koniec.
 [2026-12-25 10:40:47] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-25 10:45:47] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-24 do 2026-12-25
+[2026-12-25 10:45:48] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-25 10:45:51] 🎯 Znaleziono 1 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-25 10:45:55] ✨ Akceptacja oceny: JanMariaRumba ocenił '133 Lolek' na 9/10
+[2026-12-25 10:45:55] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-25 10:45:58] 🎯 PODGLĄD DANYCH dla '133 Lolek':
+[2026-12-25 10:45:58]    • Przed: Liczba ocen=38, Średnia=8.21, Suma=311.98
+[2026-12-25 10:45:58]    • Po:    Liczba ocen=39, Średnia=8,23, Suma=320.98
+[2026-12-25 10:45:58] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-25 10:46:15] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
