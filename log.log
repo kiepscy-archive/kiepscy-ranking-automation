@@ -3908,3 +3908,13 @@
 [2026-12-27 20:35:40] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
 [2026-12-27 20:35:42] 😴 Brak jakiejkolwiek aktywności w tematach z wczorajszego i dzisiejszego dnia. Koniec.
 [2026-12-27 20:35:42] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-27 20:40:45] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-26 do 2026-12-27
+[2026-12-27 20:40:45] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-27 20:40:49] 🎯 Znaleziono 1 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-27 20:40:54] ✨ Akceptacja oceny: Łaszczu22 ocenił '258 Kicha kręcona' na 10/10
+[2026-12-27 20:40:55] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-27 20:40:57] 🎯 PODGLĄD DANYCH dla '258 Kicha kręcona':
+[2026-12-27 20:40:57]    • Przed: Liczba ocen=49, Średnia=8.49, Suma=416.01
+[2026-12-27 20:40:57]    • Po:    Liczba ocen=50, Średnia=8,52, Suma=426.01
+[2026-12-27 20:40:57] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-27 20:41:15] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
