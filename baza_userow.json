@@ -503799,7 +503799,6 @@
             "587 Wróżba",
             "585 Święta kluska",
             "584 Lady Strzygoń",
-            "583 Tajemnica Arnolda Boczka",
             "582 Patoturystyka",
             "581 Daleki krewny z Ameryki",
             "580 Remont za friko",
@@ -503816,7 +503815,8 @@
         ],
         "ocenione": [
             "S02 Wieczna kwarantanna",
-            "258 Kicha kręcona"
+            "258 Kicha kręcona",
+            "583 Tajemnica Arnolda Boczka"
         ]
     }
 }
