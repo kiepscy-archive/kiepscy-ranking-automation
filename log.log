@@ -3933,3 +3933,14 @@
 [2026-12-27 20:50:52] 🎯 Znaleziono 1 temat(y) z nową aktywnością. Pobieranie postów...
 [2026-12-27 20:50:56] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '583 Tajemnica Arnolda Boczka', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-27 20:50:56] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-27 20:55:40] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-26 do 2026-12-27
+[2026-12-27 20:55:40] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-27 20:55:45] 🎯 Znaleziono 2 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-27 20:55:59] ✨ Akceptacja oceny: Łaszczu22 ocenił '357 Trzy ananasy' na 10/10
+[2026-12-27 20:55:59] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '583 Tajemnica Arnolda Boczka', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-27 20:55:59] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-27 20:56:01] 🎯 PODGLĄD DANYCH dla '357 Trzy ananasy':
+[2026-12-27 20:56:01]    • Przed: Liczba ocen=69, Średnia=8.29, Suma=572.01
+[2026-12-27 20:56:01]    • Po:    Liczba ocen=70, Średnia=8,31, Suma=582.01
+[2026-12-27 20:56:01] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-27 20:56:20] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
