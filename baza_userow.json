@@ -503808,7 +503808,6 @@
             "578 Android",
             "577 Osoba publiczna",
             "S01 Wielki bal",
-            "S02 Wieczna kwarantanna",
             "To jest właśnie Kiepskich świat",
             "Od kuchni, czyli jak powstawał serial",
             "W świetle \"Kiepskich\"",
@@ -503816,6 +503815,8 @@
             "Reportaż - Efekty specjalne",
             "\"500+\" z rodzinką Kiepskich!"
         ],
-        "ocenione": []
+        "ocenione": [
+            "S02 Wieczna kwarantanna"
+        ]
     }
 }
