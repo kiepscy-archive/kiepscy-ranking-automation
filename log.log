@@ -4371,3 +4371,16 @@
 [2026-12-28 19:51:10] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '357 Trzy ananasy', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-28 19:51:10] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '583 Tajemnica Arnolda Boczka', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-28 19:51:10] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-28 19:55:42] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-27 do 2026-12-28
+[2026-12-28 19:55:42] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-28 19:55:51] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-28 19:56:13] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '321 Opowieść wigilijna', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 19:56:13] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '357 Trzy ananasy', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 19:56:13] ✨ Akceptacja oceny: kafel ocenił '497 Szczęki' na 6/10
+[2026-12-28 19:56:13] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '583 Tajemnica Arnolda Boczka', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 19:56:14] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-28 19:56:17] 🎯 PODGLĄD DANYCH dla '497 Szczęki':
+[2026-12-28 19:56:17]    • Przed: Liczba ocen=23, Średnia=6.83, Suma=157.09
+[2026-12-28 19:56:17]    • Po:    Liczba ocen=24, Średnia=6,8, Suma=163.09
+[2026-12-28 19:56:17] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-28 19:56:38] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
