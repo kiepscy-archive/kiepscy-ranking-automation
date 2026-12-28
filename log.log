@@ -3727,3 +3727,10 @@
 [2026-12-28 12:11:18]    • Po:    Liczba ocen=48, Średnia=7,42, Suma=355.92
 [2026-12-28 12:11:18] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-28 12:11:35] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-28 12:15:51] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-27 do 2026-12-28
+[2026-12-28 12:15:51] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-28 12:15:58] 🎯 Znaleziono 4 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-28 12:16:16] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '321 Opowieść wigilijna', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 12:16:16] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '357 Trzy ananasy', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 12:16:16] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '583 Tajemnica Arnolda Boczka', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 12:16:16] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
