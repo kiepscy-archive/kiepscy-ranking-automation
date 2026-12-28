@@ -4384,3 +4384,11 @@
 [2026-12-28 19:56:17]    • Po:    Liczba ocen=24, Średnia=6,8, Suma=163.09
 [2026-12-28 19:56:17] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-28 19:56:38] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-28 20:01:15] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-27 do 2026-12-28
+[2026-12-28 20:01:15] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-28 20:01:27] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-28 20:02:22] ⚠️ Błąd podczas skanowania https://forum.kiepscy.org.pl/viewtopic.php?t=2578&start=25: HTTPSConnectionPool(host='forum.kiepscy.org.pl', port=443): Max retries exceeded with url: /viewtopic.php?t=2578&start=25 (Caused by ConnectTimeoutError(<HTTPSConnection(host='forum.kiepscy.org.pl', port=443) at 0x7fd1a88fe0b0>, 'Connection to forum.kiepscy.org.pl timed out. (connect timeout=40)'))
+[2026-12-28 20:03:04] ⚠️ Błąd podczas skanowania https://forum.kiepscy.org.pl/viewtopic.php?t=6683&start=25: HTTPSConnectionPool(host='forum.kiepscy.org.pl', port=443): Max retries exceeded with url: /viewtopic.php?t=6683&start=25 (Caused by ConnectTimeoutError(<HTTPSConnection(host='forum.kiepscy.org.pl', port=443) at 0x7fd1a95ac400>, 'Connection to forum.kiepscy.org.pl timed out. (connect timeout=40)'))
+[2026-12-28 20:03:45] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '321 Opowieść wigilijna', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 20:03:45] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '583 Tajemnica Arnolda Boczka', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 20:03:45] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
