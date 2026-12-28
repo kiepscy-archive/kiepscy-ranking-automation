@@ -3715,3 +3715,15 @@
 [2026-12-28 12:06:25] ⚠️ Błąd pobierania listy https://forum.kiepscy.org.pl/viewforum.php?f=8: HTTPSConnectionPool(host='forum.kiepscy.org.pl', port=443): Read timed out. (read timeout=40)
 [2026-12-28 12:06:25] 😴 Brak jakiejkolwiek aktywności w tematach z wczorajszego i dzisiejszego dnia. Koniec.
 [2026-12-28 12:06:25] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-28 12:10:50] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-27 do 2026-12-28
+[2026-12-28 12:10:50] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-28 12:10:58] 🎯 Znaleziono 3 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-28 12:11:15] ✨ Akceptacja oceny: Łaszczu22 ocenił '321 Opowieść wigilijna' na 10/10
+[2026-12-28 12:11:15] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '357 Trzy ananasy', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 12:11:15] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '583 Tajemnica Arnolda Boczka', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-28 12:11:15] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-28 12:11:18] 🎯 PODGLĄD DANYCH dla '321 Opowieść wigilijna':
+[2026-12-28 12:11:18]    • Przed: Liczba ocen=47, Średnia=7.36, Suma=345.92
+[2026-12-28 12:11:18]    • Po:    Liczba ocen=48, Średnia=7,42, Suma=355.92
+[2026-12-28 12:11:18] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-28 12:11:35] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
