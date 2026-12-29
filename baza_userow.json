@@ -503521,7 +503521,6 @@
             "303 Chichot",
             "301 Tatuaż",
             "307 Ufo",
-            "305 Krótki dzień pracy",
             "300 Barek",
             "302 Medalik",
             "304 Piwniczka",
@@ -503816,7 +503815,8 @@
             "258 Kicha kręcona",
             "583 Tajemnica Arnolda Boczka",
             "357 Trzy ananasy",
-            "321 Opowieść wigilijna"
+            "321 Opowieść wigilijna",
+            "305 Krótki dzień pracy"
         ]
     }
 }

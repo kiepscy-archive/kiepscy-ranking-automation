@@ -4943,3 +4943,16 @@
 [2026-12-29 21:41:09] ⚠️ Odrzucono ocenę: kafel ocenił '498 Koszmar', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-29 21:41:09] ⚠️ Odrzucono ocenę: kafel ocenił '497 Szczęki', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2026-12-29 21:41:09] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2026-12-29 21:45:51] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-28 do 2026-12-29
+[2026-12-29 21:45:51] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-29 21:45:59] 🎯 Znaleziono 5 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-29 21:46:21] ✨ Akceptacja oceny: Łaszczu22 ocenił '305 Krótki dzień pracy' na 10/10
+[2026-12-29 21:46:21] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '321 Opowieść wigilijna', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-29 21:46:21] ⚠️ Odrzucono ocenę: kafel ocenił '498 Koszmar', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-29 21:46:21] ⚠️ Odrzucono ocenę: kafel ocenił '497 Szczęki', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-29 21:46:21] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2026-12-29 21:46:26] 🎯 PODGLĄD DANYCH dla '305 Krótki dzień pracy':
+[2026-12-29 21:46:26]    • Przed: Liczba ocen=40, Średnia=7.0, Suma=280.00
+[2026-12-29 21:46:26]    • Po:    Liczba ocen=41, Średnia=7,07, Suma=290.00
+[2026-12-29 21:46:26] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2026-12-29 21:46:44] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
