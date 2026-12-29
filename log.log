@@ -4159,3 +4159,10 @@
 [2026-12-29 12:26:01]    • Po:    Liczba ocen=23, Średnia=7,04, Suma=161.88
 [2026-12-29 12:26:01] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
 [2026-12-29 12:26:19] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
+[2026-12-29 12:31:10] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-28 do 2026-12-29
+[2026-12-29 12:31:10] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2026-12-29 12:31:16] 🎯 Znaleziono 4 temat(y) z nową aktywnością. Pobieranie postów...
+[2026-12-29 12:31:26] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił '321 Opowieść wigilijna', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-29 12:31:26] ⚠️ Odrzucono ocenę: kafel ocenił '498 Koszmar', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-29 12:31:26] ⚠️ Odrzucono ocenę: kafel ocenił '497 Szczęki', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2026-12-29 12:31:26] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
