@@ -4108,3 +4108,9 @@
 [2027-01-01 21:06:05] ✨ Akceptacja oceny: Łaszczu22 ocenił 'S01 Wielki bal' na 7/10
 [2027-01-01 21:06:05] 💾 Zapisano zaktualizowany plik baza_userow.json.
 [2027-01-01 21:06:08] ℹ️ Brak odcinków do aktualizacji.
+[2027-01-01 21:10:59] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-31 do 2027-01-01
+[2027-01-01 21:10:59] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2027-01-01 21:11:03] 🎯 Znaleziono 2 temat(y) z nową aktywnością. Pobieranie postów...
+[2027-01-01 21:11:15] ⚠️ Odrzucono ocenę: Marciosss ocenił '413 Totto Pronto', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2027-01-01 21:11:15] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił 'S01 Wielki bal', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2027-01-01 21:11:15] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
