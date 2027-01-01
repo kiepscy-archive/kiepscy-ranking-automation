@@ -3366,3 +3366,13 @@
 [2027-01-01 08:55:34] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
 [2027-01-01 08:55:36] 😴 Brak jakiejkolwiek aktywności w tematach z wczorajszego i dzisiejszego dnia. Koniec.
 [2027-01-01 08:55:36] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2027-01-01 09:01:08] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2026-12-31 do 2027-01-01
+[2027-01-01 09:01:09] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2027-01-01 09:01:12] 🎯 Znaleziono 1 temat(y) z nową aktywnością. Pobieranie postów...
+[2027-01-01 09:01:19] ✨ Akceptacja oceny: Marciosss ocenił '413 Totto Pronto' na 9/10
+[2027-01-01 09:01:19] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2027-01-01 09:01:22] 🎯 PODGLĄD DANYCH dla '413 Totto Pronto':
+[2027-01-01 09:01:22]    • Przed: Liczba ocen=62, Średnia=3.61, Suma=223.82
+[2027-01-01 09:01:22]    • Po:    Liczba ocen=63, Średnia=3,7, Suma=232.82
+[2027-01-01 09:01:22] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2027-01-01 09:01:40] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
