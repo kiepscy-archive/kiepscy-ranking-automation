@@ -4244,3 +4244,9 @@
 [2027-01-02 14:16:20] ⚠️ Odrzucono ocenę: Marciosss ocenił 'S01 Wielki bal', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2027-01-02 14:16:20] ⚠️ Odrzucono ocenę: Ferdas20 ocenił 'S01 Wielki bal', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2027-01-02 14:16:20] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2027-01-02 14:19:44] ➕ Uruchamianie doliczenia oceny 7.0 dla odcinka 'Wielki bal' od użytkownika 'Łaszczu22'...
+[2027-01-02 14:19:47] ➕ RĘCZNE DOLICZENIE OCENY dla odcinka 'Wielki bal': Doliczono ocenę 7.0. Nowa liczba ocen: 46, Nowa średnia: 7,96
+[2027-01-02 14:19:47] ⚠️ Użytkownik 'Łaszczu22' miał już ten odcinek na liście ocenionych.
+[2027-01-02 14:19:47] 💾 Zaktualizowano plik baza_userow.json o wpis użytkownika.
+[2027-01-02 14:19:47] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2027-01-02 14:20:07] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
