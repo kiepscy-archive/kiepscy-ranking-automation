@@ -3717,3 +3717,18 @@
 [2027-01-02 10:36:06] ⚠️ Odrzucono ocenę: Marciosss ocenił '413 Totto Pronto', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2027-01-02 10:36:06] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił 'S01 Wielki bal', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
 [2027-01-02 10:36:06] 😴 Brak nowych, ważnych ocen z wczorajszego lub dzisiejszego dnia.
+[2027-01-02 10:40:59] 🚀 Uruchamianie aktualizatora. Szukam ocen z zakresu: 2027-01-01 do 2027-01-02
+[2027-01-02 10:41:00] ⚡ Szybkie skanowanie listy tematów pod kątem nowej aktywności...
+[2027-01-02 10:41:05] 🎯 Znaleziono 4 temat(y) z nową aktywnością. Pobieranie postów...
+[2027-01-02 10:41:12] ℹ️ Post użytkownika tataraktohely w temacie '312 Niestabilność' z dnia 2027-01-01 nie zawiera poprawnej oceny na końcu.
+[2027-01-02 10:41:12] ℹ️ Post użytkownika Marciosss w temacie '312 Niestabilność' z dnia 2027-01-02 nie zawiera poprawnej oceny na końcu.
+[2027-01-02 10:41:27] ✨ Akceptacja oceny: Marciosss ocenił '316 Skowyt' na 4/10
+[2027-01-02 10:41:27] ⚠️ Odrzucono ocenę: Marciosss ocenił '312 Niestabilność', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2027-01-02 10:41:27] ⚠️ Odrzucono ocenę: Marciosss ocenił '413 Totto Pronto', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2027-01-02 10:41:27] ⚠️ Odrzucono ocenę: Łaszczu22 ocenił 'S01 Wielki bal', ale ma już ten odcinek na liście ocenionych (ocena nie została policzona ponownie).
+[2027-01-02 10:41:27] 💾 Zapisano zaktualizowany plik baza_userow.json.
+[2027-01-02 10:41:30] 🎯 PODGLĄD DANYCH dla '316 Skowyt':
+[2027-01-02 10:41:30]    • Przed: Liczba ocen=54, Średnia=3.92, Suma=211.68
+[2027-01-02 10:41:30]    • Po:    Liczba ocen=55, Średnia=3,92, Suma=215.68
+[2027-01-02 10:41:30] 💾 Utworzono/zaktualizowano lokalną kopię zapasową w pliku: tabela_backup.json
+[2027-01-02 10:41:50] ✅ Pomyślnie zaktualizowano tabelę i przeliczono ranking ex aequo!
